@@ -1,0 +1,14 @@
+{
+  "name": "마이사주캘 - 사주 만세력 운세 캘린더",
+  "short_name": "마이사주캘",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0B132E",
+  "theme_color": "#0B132E",
+  "lang": "ko",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
