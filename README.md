@@ -4,3 +4,8 @@
 링크의 `#` 뒤에는 계산이 끝난 운세 결과만 담겨 있고, 브라우저가 서버로 보내지 않아요. 이 저장소에는 개인 정보가 없어요.
 
 이 폴더는 앱 저장소(mysajucal-app)에서 `npm run build:share`로 만든 `dist-share`를 그대로 올린 것이에요. 직접 고치지 마세요.
+
+## 꾸미기 스티커 (`stickers/mysajucal/`)
+
+앱의 공유 이미지 꾸미기 스티커예요. 앱 크기를 줄이려고 앱에 넣지 않고, 앱이 처음 켤 때 여기서 받아 폰에 저장해요.
+`index.json`(버전 · 목록 · 파일 해시)과 `*.webp` 그림은 앱 저장소에서 `npm run pack:stickers`로 만든 `dist-stickers`를 그대로 올린 것이에요. 스티커를 더하면 앱 저장소 `stickers-web/list.json`의 version을 올리고 다시 만들어 올려요.
