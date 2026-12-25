@@ -16,3 +16,9 @@
 
 마이타로캘 앱에서 공유한 타로 링크(`https://dusaramsplus-lab.github.io/tarot/#…`)를 여는 페이지예요. 카드 결과는 링크의 `#` 뒤에만 담겨 있고 서버로 보내지 않아요.
 앱 저장소(mytarocal-app)에서 `npm run build:share`로 만든 `dist-share`를 `tarot/` 안에만 그대로 올려요. 맨 위 폴더(마이사주캘 페이지)는 건드리지 않아요.
+
+## 마이별자리캘 공유 결과 보기 페이지 (`star/`)
+
+마이별자리캘 앱에서 공유한 별자리 링크(`https://dusaramsplus-lab.github.io/star/#…`)와 친구 초대 궁합 링크(`https://dusaramsplus-lab.github.io/star/g/#i…`)를 여는 페이지예요.
+초대 링크에는 별자리 번호(태양 · 달 · 수성 · 금성 · 화성 · 상승) · 별명 · 성별 · 30일 만료일만 담기고, 생년월일은 없어요. 친구가 넣는 생일은 친구 폰 화면에서만 계산하고 보내지 않아요.
+앱 저장소(mystarcal-app)에서 `npm run build:share`로 만든 `dist-share`를 `star/` 안에만 그대로 올려요. 맨 위 폴더(마이사주캘) · `g/` · `tarot/`은 건드리지 않아요.
